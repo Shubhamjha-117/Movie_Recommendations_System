@@ -2,7 +2,7 @@
 
 A content-based movie recommendation web application built with **Python**, **Scikit-Learn**, and **Streamlit**. Given a selected movie from the TMDB 5000 dataset, the app recommends the top 5 most similar movies along with their official posters fetched dynamically via the TMDB API.
 
-
+App Link : https://cineverse-sjha.streamlit.app/
 
 ## ✨ Features
 
